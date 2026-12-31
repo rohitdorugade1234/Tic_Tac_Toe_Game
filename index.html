@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tic Tac Toe</title>
+</head>
+
+<body>
+    <header>
+        <h1>Tic Tac Toe</h1>
+    </header>
+    <main class="game-shell">
+        <div class="hud-bar">
+            <div class="player-stat" id="hud-x">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>PLAYER X: <strong id="score-x">0</strong></span>
+            </div>
+
+            <div class="turn-pill" id="turn-pill">TURN: O</div>
+
+            <div class="player-stat" id="hud-o">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>PLAYER O: <strong id="score-o">1</strong></span>
+            </div>
+        </div>
+
+        <section class="container">
+            <div class="boxs">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </section>
+        <div class="bottom-bar">
+            <p id="msg">Play your move</p>
+            <div class="btn-row">
+                <button type="button" id="reset-btn">Reset Game</button>
+                <button type="button" id="reset-scores-btn">Reset Scores</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
